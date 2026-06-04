@@ -1,0 +1,9 @@
+{
+  "name": "Remix: Remix: Veo Studio",
+  "description": "An effortless video generator powered by Veo, with live prayer times, Bangladeshi weather, alternating Sahih Hadiths, and the beautiful story of Habiba (বাবার হাত ধরবে হাবিবা).",
+  "requestFramePermissions": [],
+  "prompt": "",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
